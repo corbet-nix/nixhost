@@ -104,7 +104,7 @@ of the node it stands on.
 
 ```nix
 {
-  inputs.nixhost.url = "git+https://git.corbet.ch/corbet-nix/nixhost-corbet-ch.git?allRefs=1";
+  inputs.nixhost.url = "git+https://git.corbet.ch/corbet-nix/nixhost.git?allRefs=1";
   # The repositories that own the hardware facts are separate inputs; nixhost takes no flake
   # input on any of them.
 
