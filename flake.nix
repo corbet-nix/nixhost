@@ -24,7 +24,7 @@
         "aarch64-linux"
       ];
       forAllSystems = lib.genAttrs supportedSystems;
-      pkgsFor = system: import nixpkgs { inherit system; };
+      pkgsFor = system: nixpkgs.legacyPackages.${system};
     in
     {
       # One file for all three backends: no `pkgs` argument, only options/assertions, so there is
